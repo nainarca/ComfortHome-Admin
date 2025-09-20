@@ -1,0 +1,141 @@
+{
+  "serviceInfo": {
+    "id": "real-estate",
+    "name": "Comfort Home Real Estate",
+    "type": "Real Estate Services",
+    "price": 25000,
+    "description": "Complete real estate solutions including property rentals, sales, and management services.",
+    "amenities": [
+      "Property consultation",
+      "Legal assistance",
+      "Property management",
+      "Rental services",
+      "Sales services",
+      "Documentation help",
+      "Property inspection",
+      "Market analysis"
+    ],
+    "photos": [
+      "assets/images/realestate/property1.jpg",
+      "assets/images/realestate/property2.jpg",
+      "assets/images/realestate/property3.jpg"
+    ],
+    "rules": [
+      "Professional consultation required",
+      "Valid documents needed",
+      "Advance booking required",
+      "Terms and conditions apply"
+    ],
+    "location": "B6, Rams Flat, No7 Panchayat Road, Perungudi, Chennai - 600096",
+    "contactInfo": {
+      "phone": "+91 98409 89820",
+      "email": "realestate@comfort.com"
+    }
+  },
+  "rentProperties": [
+    {
+      "id": "2bhk-rent-1",
+      "name": "2BHK Apartment",
+      "price": 25000,
+      "description": "Spacious 2 bedroom apartment with modern amenities",
+      "features": ["2 Bedrooms", "2 Bathrooms", "Living Room", "Kitchen", "Balcony", "Parking"],
+      "photos": [
+        "assets/images/realestate/2bhk-rent1.jpg",
+        "assets/images/realestate/2bhk-rent2.jpg"
+      ],
+      "location": "Perungudi, Chennai",
+      "area": "1200 sq ft",
+      "furnished": "Semi-furnished",
+      "available": true,
+      "deposit": 50000,
+      "maintenance": 2000
+    },
+    {
+      "id": "3bhk-rent-1",
+      "name": "3BHK Apartment",
+      "price": 35000,
+      "description": "Luxurious 3 bedroom apartment perfect for families",
+      "features": ["3 Bedrooms", "2 Bathrooms", "Living Room", "Kitchen", "Balcony", "Parking", "Study Room"],
+      "photos": [
+        "assets/images/realestate/3bhk-rent1.jpg",
+        "assets/images/realestate/3bhk-rent2.jpg"
+      ],
+      "location": "Sholinganallur, Chennai",
+      "area": "1500 sq ft",
+      "furnished": "Fully furnished",
+      "available": true,
+      "deposit": 70000,
+      "maintenance": 3000
+    },
+    {
+      "id": "2bhk-rent-2",
+      "name": "2BHK Premium Apartment",
+      "price": 30000,
+      "description": "Premium 2 bedroom apartment with luxury amenities",
+      "features": ["2 Bedrooms", "2 Bathrooms", "Living Room", "Kitchen", "Balcony", "Parking", "Gym Access"],
+      "photos": [
+        "assets/images/realestate/2bhk-rent-premium1.jpg",
+        "assets/images/realestate/2bhk-rent-premium2.jpg"
+      ],
+      "location": "OMR, Chennai",
+      "area": "1300 sq ft",
+      "furnished": "Fully furnished",
+      "available": true,
+      "deposit": 60000,
+      "maintenance": 2500
+    }
+  ],
+  "saleProperties": [
+    {
+      "id": "2bhk-sale-1",
+      "name": "2BHK Apartment",
+      "price": 4500000,
+      "description": "Modern 2 bedroom apartment for sale in prime location",
+      "features": ["2 Bedrooms", "2 Bathrooms", "Living Room", "Kitchen", "Balcony", "Parking"],
+      "photos": [
+        "assets/images/realestate/2bhk-sale1.jpg",
+        "assets/images/realestate/2bhk-sale2.jpg"
+      ],
+      "location": "Perungudi, Chennai",
+      "area": "1200 sq ft",
+      "furnished": "Semi-furnished",
+      "available": true,
+      "pricePerSqFt": 3750,
+      "age": "2 years"
+    },
+    {
+      "id": "3bhk-sale-1",
+      "name": "3BHK Apartment",
+      "price": 6500000,
+      "description": "Premium 3 bedroom apartment for sale with luxury amenities",
+      "features": ["3 Bedrooms", "2 Bathrooms", "Living Room", "Kitchen", "Balcony", "Parking", "Study Room"],
+      "photos": [
+        "assets/images/realestate/3bhk-sale1.jpg",
+        "assets/images/realestate/3bhk-sale2.jpg"
+      ],
+      "location": "Sholinganallur, Chennai",
+      "area": "1500 sq ft",
+      "furnished": "Fully furnished",
+      "available": true,
+      "pricePerSqFt": 4333,
+      "age": "1 year"
+    },
+    {
+      "id": "2bhk-sale-2",
+      "name": "2BHK Luxury Apartment",
+      "price": 5500000,
+      "description": "Luxury 2 bedroom apartment with premium finishes",
+      "features": ["2 Bedrooms", "2 Bathrooms", "Living Room", "Kitchen", "Balcony", "Parking", "Gym Access", "Swimming Pool"],
+      "photos": [
+        "assets/images/realestate/2bhk-sale-luxury1.jpg",
+        "assets/images/realestate/2bhk-sale-luxury2.jpg"
+      ],
+      "location": "OMR, Chennai",
+      "area": "1400 sq ft",
+      "furnished": "Fully furnished",
+      "available": true,
+      "pricePerSqFt": 3928,
+      "age": "New"
+    }
+  ]
+}

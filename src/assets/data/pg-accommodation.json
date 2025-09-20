@@ -1,0 +1,103 @@
+{
+  "serviceInfo": {
+    "id": "pg-accommodation",
+    "name": "Comfort Home PG Accommodation",
+    "type": "Paying Guest",
+    "price": 9000,
+    "description": "Modern, fully furnished AC paying guest accommodation with self-cooking facilities. Located in a prime area with excellent connectivity and all modern amenities.",
+    "amenities": [
+      "AC Rooms (All rooms)",
+      "Self-cooking facilities",
+      "TV in each room",
+      "Refrigerator",
+      "Washing machine",
+      "High-speed WiFi",
+      "Covered car parking",
+      "24/7 security",
+      "CCTV surveillance",
+      "Power backup",
+      "Water purifier",
+      "Common kitchen area"
+    ],
+    "photos": [
+      "assets/images/pg/room1.jpg",
+      "assets/images/pg/room2.jpg",
+      "assets/images/pg/room3.jpg",
+      "assets/images/pg/room4.jpg",
+      "assets/images/pg/room5.jpg",
+      "assets/images/pg/room6.jpg",
+      "assets/images/pg/room7.jpg",
+      "assets/images/pg/room8.jpg"
+    ],
+    "rules": [
+      "Advance payment: One month rent",
+      "Minimum stay: 3 months",
+      "If vacated within 3 months, advance will not be refunded",
+      "Electricity bill to be paid every 2 months",
+      "No smoking inside the premises",
+      "No pets allowed",
+      "Visitors allowed only till 10 PM",
+      "Maintain cleanliness",
+      "No loud music after 11 PM"
+    ],
+    "location": "A9 Rams Habitat, Sholinganallur, Rajiv Gandhi Salai, Elcot Sez, Karapakkam, Chennai, Tamil Nadu 600119",
+    "mapLocation": "https://maps.google.com/?q=A9+Rams+Habitat+Sholinganallur+Rajiv+Gandhi+Salai+Elcot+Sez+Karapakkam+Chennai+Tamil+Nadu+600119",
+    "contactInfo": {
+      "phone": "+91 98409 89820",
+      "phone2": "+91 95975 93365",
+      "whatsapp": "+91 98409 89820",
+      "email": "comfort@home.com"
+    }
+  },
+  "roomTypes": [
+    {
+      "id": "single-sharing",
+      "name": "Single Sharing Room",
+      "price": 18000,
+      "description": "Private AC room with all amenities",
+      "features": ["AC", "TV", "Fridge", "WiFi", "Self-cooking"],
+      "available": true,
+      "totalRooms": 10,
+      "bookedRooms": 6,
+      "availableRooms": 4
+    },
+    {
+      "id": "double-sharing",
+      "name": "Two Sharing Room",
+      "price": 9000,
+      "description": "Shared AC room for 2 people",
+      "features": ["AC", "TV", "Fridge", "WiFi", "Self-cooking"],
+      "available": true,
+      "totalRooms": 10,
+      "bookedRooms": 6,
+      "availableRooms": 4
+    }
+  ],
+  "availability": {
+    "totalRooms": 20,
+    "bookedRooms": 12,
+    "availableRooms": 8,
+    "maleOccupants": 8,
+    "femaleOccupants": 4
+  },
+  "facilities": {
+    "security": "24/7 CCTV surveillance with security guards",
+    "maintenance": "Daily housekeeping and maintenance",
+    "laundry": "Washing machine available for residents",
+    "kitchen": "Common kitchen with gas connection",
+    "parking": "Covered parking for two-wheelers and cars",
+    "power": "Power backup for essential appliances",
+    "water": "RO water purifier for drinking water",
+    "internet": "High-speed WiFi throughout the property"
+  },
+  "policies": {
+    "advance": "One month rent as advance",
+    "minimumStay": "3 months minimum stay required",
+    "refundPolicy": "Advance not refundable if vacated within 3 months",
+    "electricity": "Electricity bill to be paid every 2 months",
+    "visitors": "Visitors allowed till 10 PM only",
+    "smoking": "No smoking inside premises",
+    "pets": "No pets allowed",
+    "noise": "No loud music after 11 PM"
+  }
+}

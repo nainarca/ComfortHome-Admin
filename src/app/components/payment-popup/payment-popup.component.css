@@ -1,0 +1,40 @@
+/* Payment popup specific styles */
+.payment-popup-overlay {
+  backdrop-filter: blur(4px);
+}
+
+/* Animation for popup */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.payment-popup-content {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* Payment method selection hover effect */
+.payment-method-option:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Loading spinner animation */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}

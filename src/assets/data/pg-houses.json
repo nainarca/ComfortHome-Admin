@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "pg_number": "PG001",
+    "house_name": "Comfort Villa",
+    "floor_number": 1,
+    "flat_number": "A-101",
+    "total_rooms": 3,
+    "accessories": "AC, TV, Refrigerator, Washing Machine, WiFi",
+    "incharge_name": "Rajesh Kumar",
+    "incharge_phone": "+91 98409 89820",
+    "house_type": "Rent",
+    "total_rent_paid": 25000,
+    "maintenance_cost": 5000,
+    "rooms": [
+      {
+        "id": 1,
+        "room_number": "Room 1",
+        "total_beds": 2,
+        "photos": ["assets/images/pg/room1.jpg", "assets/images/pg/room2.jpg"],
+        "beds": [
+          {
+            "id": 1,
+            "bed_number": "Bed 1",
+            "bed_cost": 9000,
+            "is_occupied": true,
+            "customer_name": "John Doe",
+            "customer_phone": "+91 98765 12345",
+            "customer_address": "123 Main Street, Chennai",
+            "booking_date": "2024-01-15T10:30:00.000Z"
+          },
+          {
+            "id": 2,
+            "bed_number": "Bed 2",
+            "bed_cost": 9000,
+            "is_occupied": false,
+            "customer_name": null,
+            "customer_phone": null,
+            "customer_address": null,
+            "booking_date": null
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "room_number": "Room 2",
+        "total_beds": 3,
+        "photos": ["assets/images/pg/room3.jpg", "assets/images/pg/room4.jpg"],
+        "beds": [
+          {
+            "id": 3,
+            "bed_number": "Bed 1",
+            "bed_cost": 8500,
+            "is_occupied": true,
+            "customer_name": "Jane Smith",
+            "customer_phone": "+91 98765 23456",
+            "customer_address": "456 Park Avenue, Chennai",
+            "booking_date": "2024-01-20T14:15:00.000Z"
+          },
+          {
+            "id": 4,
+            "bed_number": "Bed 2",
+            "bed_cost": 8500,
+            "is_occupied": true,
+            "customer_name": "Mike Johnson",
+            "customer_phone": "+91 98765 34567",
+            "customer_address": "789 Oak Street, Chennai",
+            "booking_date": "2024-02-01T09:45:00.000Z"
+          },
+          {
+            "id": 5,
+            "bed_number": "Bed 3",
+            "bed_cost": 8500,
+            "is_occupied": false,
+            "customer_name": null,
+            "customer_phone": null,
+            "customer_address": null,
+            "booking_date": null
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "room_number": "Room 3",
+        "total_beds": 2,
+        "photos": ["assets/images/pg/room5.jpg", "assets/images/pg/room6.jpg"],
+        "beds": [
+          {
+            "id": 6,
+            "bed_number": "Bed 1",
+            "bed_cost": 9500,
+            "is_occupied": false,
+            "customer_name": null,
+            "customer_phone": null,
+            "customer_address": null,
+            "booking_date": null
+          },
+          {
+            "id": 7,
+            "bed_number": "Bed 2",
+            "bed_cost": 9500,
+            "is_occupied": false,
+            "customer_name": null,
+            "customer_phone": null,
+            "customer_address": null,
+            "booking_date": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "pg_number": "PG002",
+    "house_name": "Green Park PG",
+    "floor_number": 2,
+    "flat_number": "B-201",
+    "total_rooms": 2,
+    "accessories": "AC, TV, Refrigerator, WiFi",
+    "incharge_name": "Priya Sharma",
+    "incharge_phone": "+91 95975 93365",
+    "house_type": "Own",
+    "total_rent_paid": null,
+    "maintenance_cost": null,
+    "rooms": [
+      {
+        "id": 4,
+        "room_number": "Room A",
+        "total_beds": 2,
+        "photos": ["assets/images/pg/room7.jpg"],
+        "beds": [
+          {
+            "id": 8,
+            "bed_number": "Bed 1",
+            "bed_cost": 8000,
+            "is_occupied": true,
+            "customer_name": "Sarah Wilson",
+            "customer_phone": "+91 98765 45678",
+            "customer_address": "321 Elm Street, Chennai",
+            "booking_date": "2024-01-10T16:20:00.000Z"
+          },
+          {
+            "id": 9,
+            "bed_number": "Bed 2",
+            "bed_cost": 8000,
+            "is_occupied": false,
+            "customer_name": null,
+            "customer_phone": null,
+            "customer_address": null,
+            "booking_date": null
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "room_number": "Room B",
+        "total_beds": 2,
+        "photos": ["assets/images/pg/room8.jpg"],
+        "beds": [
+          {
+            "id": 10,
+            "bed_number": "Bed 1",
+            "bed_cost": 8000,
+            "is_occupied": false,
+            "customer_name": null,
+            "customer_phone": null,
+            "customer_address": null,
+            "booking_date": null
+          },
+          {
+            "id": 11,
+            "bed_number": "Bed 2",
+            "bed_cost": 8000,
+            "is_occupied": false,
+            "customer_name": null,
+            "customer_phone": null,
+            "customer_address": null,
+            "booking_date": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "pg_number": "PG003",
+    "house_name": "Sunshine Home",
+    "floor_number": 1,
+    "flat_number": "C-102",
+    "total_rooms": 4,
+    "accessories": "AC, TV, Refrigerator, Washing Machine, WiFi, Water Purifier",
+    "incharge_name": "Amit Singh",
+    "incharge_phone": "+91 98765 43210",
+    "house_type": "Rent",
+    "total_rent_paid": 30000,
+    "maintenance_cost": 6000,
+    "rooms": [
+      {
+        "id": 6,
+        "room_number": "Room 1",
+        "total_beds": 2,
+        "photos": ["assets/images/pg/room1.jpg"],
+        "beds": [
+          {
+            "id": 12,
+            "bed_number": "Bed 1",
+            "bed_cost": 10000,
+            "is_occupied": true,
+            "customer_name": "David Brown",
+            "customer_phone": "+91 98765 56789",
+            "customer_address": "654 Pine Street, Chennai",
+            "booking_date": "2024-01-25T11:30:00.000Z"
+          },
+          {
+            "id": 13,
+            "bed_number": "Bed 2",
+            "bed_cost": 10000,
+            "is_occupied": false,
+            "customer_name": null,
+            "customer_phone": null,
+            "customer_address": null,
+            "booking_date": null
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "room_number": "Room 2",
+        "total_beds": 3,
+        "photos": ["assets/images/pg/room2.jpg"],
+        "beds": [
+          {
+            "id": 14,
+            "bed_number": "Bed 1",
+            "bed_cost": 9500,
+            "is_occupied": true,
+            "customer_name": "Lisa Davis",
+            "customer_phone": "+91 98765 67890",
+            "customer_address": "987 Cedar Avenue, Chennai",
+            "booking_date": "2024-02-05T13:45:00.000Z"
+          },
+          {
+            "id": 15,
+            "bed_number": "Bed 2",
+            "bed_cost": 9500,
+            "is_occupied": true,
+            "customer_name": "Tom Wilson",
+            "customer_phone": "+91 98765 78901",
+            "customer_address": "147 Birch Lane, Chennai",
+            "booking_date": "2024-02-10T15:20:00.000Z"
+          },
+          {
+            "id": 16,
+            "bed_number": "Bed 3",
+            "bed_cost": 9500,
+            "is_occupied": false,
+            "customer_name": null,
+            "customer_phone": null,
+            "customer_address": null,
+            "booking_date": null
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "room_number": "Room 3",
+        "total_beds": 2,
+        "photos": ["assets/images/pg/room3.jpg"],
+        "beds": [
+          {
+            "id": 17,
+            "bed_number": "Bed 1",
+            "bed_cost": 10000,
+            "is_occupied": false,
+            "customer_name": null,
+            "customer_phone": null,
+            "customer_address": null,
+            "booking_date": null
+          },
+          {
+            "id": 18,
+            "bed_number": "Bed 2",
+            "bed_cost": 10000,
+            "is_occupied": false,
+            "customer_name": null,
+            "customer_phone": null,
+            "customer_address": null,
+            "booking_date": null
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "room_number": "Room 4",
+        "total_beds": 4,
+        "photos": ["assets/images/pg/room4.jpg"],
+        "beds": [
+          {
+            "id": 19,
+            "bed_number": "Bed 1",
+            "bed_cost": 9000,
+            "is_occupied": true,
+            "customer_name": "Emma Taylor",
+            "customer_phone": "+91 98765 89012",
+            "customer_address": "258 Maple Drive, Chennai",
+            "booking_date": "2024-01-30T12:15:00.000Z"
+          },
+          {
+            "id": 20,
+            "bed_number": "Bed 2",
+            "bed_cost": 9000,
+            "is_occupied": false,
+            "customer_name": null,
+            "customer_phone": null,
+            "customer_address": null,
+            "booking_date": null
+          },
+          {
+            "id": 21,
+            "bed_number": "Bed 3",
+            "bed_cost": 9000,
+            "is_occupied": false,
+            "customer_name": null,
+            "customer_phone": null,
+            "customer_address": null,
+            "booking_date": null
+          },
+          {
+            "id": 22,
+            "bed_number": "Bed 4",
+            "bed_cost": 9000,
+            "is_occupied": false,
+            "customer_name": null,
+            "customer_phone": null,
+            "customer_address": null,
+            "booking_date": null
+          }
+        ]
+      }
+    ]
+  }
+]

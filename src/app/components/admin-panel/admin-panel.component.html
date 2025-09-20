@@ -1,0 +1,323 @@
+<div class="admin-panel">
+  <!-- Header -->
+  <div class="admin-header">
+    <h1>ComfortHome Admin Panel</h1>
+    <p>Manage your services and accommodations</p>
+  </div>
+
+  <!-- Service Selection -->
+  <div class="service-tabs">
+    <button 
+      class="tab-button" 
+      [class.active]="selectedService === 'pg'"
+      (click)="selectService('pg')">
+      Paying Guest Accommodation
+    </button>
+    <button 
+      class="tab-button" 
+      [class.active]="selectedService === 'realestate'"
+      (click)="selectService('realestate')">
+      Real Estate
+    </button>
+    <button 
+      class="tab-button" 
+      [class.active]="selectedService === 'homeservices'"
+      (click)="selectService('homeservices')">
+      Home Services
+    </button>
+  </div>
+
+  <!-- PG Accommodation Management -->
+  <div *ngIf="selectedService === 'pg'" class="pg-management">
+    <!-- Add PG Button -->
+    <div class="action-bar">
+      <button class="add-pg-btn" (click)="showAddPGPopup()">
+        <i class="icon">+</i> Add New PG
+      </button>
+    </div>
+
+    <!-- PG List Table -->
+    <div class="pg-list">
+      <h2>PG Accommodation List</h2>
+      <div class="table-container">
+        <table class="pg-table">
+          <thead>
+            <tr>
+              <th>PG Number</th>
+              <th>House Name</th>
+              <th>Location</th>
+              <th>Total Rooms</th>
+              <th>Total Beds</th>
+              <th>Occupied</th>
+              <th>Available</th>
+              <th>Incharge</th>
+              <th>House Type</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let pg of pgHouses">
+              <td>{{ pg.pg_number }}</td>
+              <td>{{ pg.house_name }}</td>
+              <td>Floor {{ pg.floor_number }}, {{ pg.flat_number }}</td>
+              <td>{{ pg.total_rooms }}</td>
+              <td>{{ getTotalBeds(pg) }}</td>
+              <td class="occupied">{{ getOccupiedBeds(pg) }}</td>
+              <td class="available">{{ getAvailableBeds(pg) }}</td>
+              <td>{{ pg.incharge_name }}</td>
+              <td>{{ pg.house_type }}</td>
+              <td>
+                <button class="action-btn edit" title="Edit">✏️</button>
+                <button class="action-btn delete" title="Delete" (click)="deletePG(pg.id!)">🗑️</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Real Estate Management (Placeholder) -->
+  <div *ngIf="selectedService === 'realestate'" class="service-placeholder">
+    <h2>Real Estate Management</h2>
+    <p>Real estate management features will be implemented here.</p>
+  </div>
+
+  <!-- Home Services Management (Placeholder) -->
+  <div *ngIf="selectedService === 'homeservices'" class="service-placeholder">
+    <h2>Home Services Management</h2>
+    <p>Home services management features will be implemented here.</p>
+  </div>
+
+  <!-- Add PG Popup Form -->
+  <div *ngIf="showAddPGForm" class="popup-overlay" (click)="closeAddPGPopup()">
+    <div class="popup-content" (click)="$event.stopPropagation()">
+      <div class="popup-header">
+        <h2>Add New PG</h2>
+        <button class="close-btn" (click)="closeAddPGPopup()">×</button>
+      </div>
+
+      <form class="pg-form" (ngSubmit)="addPG()">
+        <!-- PG Details Section -->
+        <div class="form-section">
+          <h3>PG Details</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pgNumber">PG Number *</label>
+              <input 
+                type="text" 
+                id="pgNumber" 
+                [(ngModel)]="newPG.pg_number" 
+                name="pgNumber"
+                required>
+            </div>
+            <div class="form-group">
+              <label for="houseName">House Name *</label>
+              <input 
+                type="text" 
+                id="houseName" 
+                [(ngModel)]="newPG.house_name" 
+                name="houseName"
+                required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="floorNumber">Floor Number *</label>
+              <input 
+                type="number" 
+                id="floorNumber" 
+                [(ngModel)]="newPG.floor_number" 
+                name="floorNumber"
+                min="1"
+                required>
+            </div>
+            <div class="form-group">
+              <label for="flatNumber">Flat Number *</label>
+              <input 
+                type="text" 
+                id="flatNumber" 
+                [(ngModel)]="newPG.flat_number" 
+                name="flatNumber"
+                required>
+            </div>
+            <div class="form-group">
+              <label for="totalRooms">Number of Rooms *</label>
+              <input 
+                type="number" 
+                id="totalRooms" 
+                [(ngModel)]="newPG.total_rooms" 
+                name="totalRooms"
+                min="1"
+                (change)="onTotalRoomsChange()"
+                required>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room Details Section -->
+        <div class="form-section">
+          <h3>Room Details</h3>
+          <div *ngFor="let room of newPG.rooms; let i = index" class="room-group">
+            <h4>Room {{ i + 1 }}</h4>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Room Number</label>
+                <input 
+                  type="text" 
+                  [(ngModel)]="room.room_number" 
+                  [name]="'roomNumber' + i"
+                  required>
+              </div>
+              <div class="form-group">
+                <label>Number of Beds</label>
+                <input 
+                  type="number" 
+                  [(ngModel)]="room.total_beds" 
+                  [name]="'totalBeds' + i"
+                  min="1"
+                  (change)="onTotalBedsChange(room)"
+                  required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Upload Photos</label>
+              <input 
+                type="file" 
+                multiple 
+                accept="image/*"
+                [name]="'photos' + i">
+            </div>
+
+            <!-- Bed Details -->
+            <div *ngIf="room.beds && room.beds.length > 0" class="beds-section">
+              <h5>Bed Details</h5>
+              <div *ngFor="let bed of room.beds; let j = index" class="bed-group">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label>Bed Number</label>
+                    <input 
+                      type="text" 
+                      [(ngModel)]="bed.bed_number" 
+                      [name]="'bedNumber' + i + j"
+                      required>
+                  </div>
+                  <div class="form-group">
+                    <label>Bed Cost (₹)</label>
+                    <input 
+                      type="number" 
+                      [(ngModel)]="bed.bed_cost" 
+                      [name]="'bedCost' + i + j"
+                      min="0"
+                      step="0.01"
+                      required>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label>Customer Name (if booked)</label>
+                    <input 
+                      type="text" 
+                      [(ngModel)]="bed.customer_name" 
+                      [name]="'customerName' + i + j">
+                  </div>
+                  <div class="form-group">
+                    <label>Customer Phone</label>
+                    <input 
+                      type="tel" 
+                      [(ngModel)]="bed.customer_phone" 
+                      [name]="'customerPhone' + i + j">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label>Customer Address</label>
+                  <textarea 
+                    [(ngModel)]="bed.customer_address" 
+                    [name]="'customerAddress' + i + j"
+                    rows="2"></textarea>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Additional Information Section -->
+        <div class="form-section">
+          <h3>Additional Information</h3>
+          <div class="form-group">
+            <label for="accessories">Accessories</label>
+            <textarea 
+              id="accessories" 
+              [(ngModel)]="newPG.accessories" 
+              name="accessories"
+              rows="3"
+              placeholder="e.g., AC, TV, Refrigerator, WiFi, etc."></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="inchargeName">Incharge Name *</label>
+              <input 
+                type="text" 
+                id="inchargeName" 
+                [(ngModel)]="newPG.incharge_name" 
+                name="inchargeName"
+                required>
+            </div>
+            <div class="form-group">
+              <label for="inchargePhone">Incharge Phone *</label>
+              <input 
+                type="tel" 
+                id="inchargePhone" 
+                [(ngModel)]="newPG.incharge_phone" 
+                name="inchargePhone"
+                required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="houseType">House Type *</label>
+            <select 
+              id="houseType" 
+              [(ngModel)]="newPG.house_type" 
+              name="houseType"
+              required>
+              <option value="Own">Own</option>
+              <option value="Rent">Rent</option>
+            </select>
+          </div>
+
+          <!-- Rent Details (shown only if house type is Rent) -->
+          <div *ngIf="newPG.house_type === 'Rent'" class="rent-details">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="totalRentPaid">Total Rent Paid (₹)</label>
+                <input 
+                  type="number" 
+                  id="totalRentPaid" 
+                  [(ngModel)]="newPG.total_rent_paid" 
+                  name="totalRentPaid"
+                  min="0"
+                  step="0.01">
+              </div>
+              <div class="form-group">
+                <label for="maintenanceCost">Maintenance Cost (₹)</label>
+                <input 
+                  type="number" 
+                  id="maintenanceCost" 
+                  [(ngModel)]="newPG.maintenance_cost" 
+                  name="maintenanceCost"
+                  min="0"
+                  step="0.01">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Actions -->
+        <div class="form-actions">
+          <button type="button" class="btn-cancel" (click)="closeAddPGPopup()">Cancel</button>
+          <button type="submit" class="btn-submit">Add PG</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
